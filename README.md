@@ -1,1 +1,1 @@
-**~ THIS IS MY SPACE ~** ^_^ 
+~ THIS IS MY SPACE ~ ^_^ 
